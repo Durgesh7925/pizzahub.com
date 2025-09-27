@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('./images/bg_4.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+.payment-container {
+    min-height: 80vh;
+}
+
+.logo img {
+    height: 70px;
+}
+
+.order-summary {
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    padding: 20px;
+    position: sticky;
+    top: 100px;
+}
+
+.payment-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+
+.payment-item:last-child {
+    border-bottom: none;
+}
+
+.summary-details {
+    margin: 20px 0;
+}
+
+.summary-details div {
+    margin-bottom: 10px;
+}
+
+.total {
+    font-size: 1.2em;
+    color: #ffc107;
+}
+
+.payment-form {
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.form-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #ffc107;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #444;
+    color: white;
+    padding: 12px;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: #ffc107;
+    color: white;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+.form-check-label {
+    margin-left: 10px;
+}
+
+.payment-methods .form-check {
+    margin-bottom: 15px;
+}
+
+.loading-spinner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-content {
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid #ffc107;
+}
+
+.modal-body {
+    padding: 40px;
+}
+
+.btn {
+    padding: 12px 30px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .order-summary {
+        position: static;
+        margin-bottom: 30px;
+    }
+    
+    .payment-form {
+        padding: 20px;
+    }
+}
